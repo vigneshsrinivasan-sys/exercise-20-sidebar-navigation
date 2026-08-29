@@ -1,6 +1,6 @@
 # Exercise 20 — Sidebar Navigation
 
-[Live demo ↗](https://vigneshsrinivasan-sys.github.io/exercise-20-sidebar-navigation/) · [HTML source](index.html) · [CSS source](styles.css)
+[Live demo](https://vigneshsrinivasan-sys.github.io/exercise-20-sidebar-navigation/) · [HTML source](index.html) · [CSS source](styles.css)
 
 ![Rendered preview](preview.png)
 
