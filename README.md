@@ -1,6 +1,6 @@
 # Exercise 20 — Sidebar Navigation
 
-[Live demo](https://vigneshsrinivasan-sys.github.io/exercise-20-sidebar-navigation/) · [View source](https://github.com/vigneshsrinivasan-sys/exercise-20-sidebar-navigation)
+[Live demo ↗](https://vigneshsrinivasan-sys.github.io/exercise-20-sidebar-navigation/) · [HTML source](index.html) · [CSS source](styles.css)
 
 ![Rendered preview](preview.png)
 
@@ -25,4 +25,3 @@ A vertical navigation structure uses repeated links, constrained layout, active 
 ## Sequence
 
 **Exercise 20 of 27** · Independent practice
-
