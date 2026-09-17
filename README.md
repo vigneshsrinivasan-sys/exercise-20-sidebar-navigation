@@ -24,4 +24,4 @@ A vertical navigation structure uses repeated links, constrained layout, active 
 
 ## Sequence
 
-**Exercise 20 of 27** · Independent practice
+**Exercise 20** · Independent practice
